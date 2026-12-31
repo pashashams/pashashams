@@ -6,9 +6,20 @@
 
 I build full-stack web applications that bring together modern interfaces, structured data and backend systems.
 
-My work spans TypeScript and Python applications, REST APIs, relational and graph databases, and deployment-ready development workflows.
+My work spans TypeScript and Python applications, REST APIs, relational and graph databases, machine learning and reproducible data analysis.
 
 ## Featured projects
+
+### [Amazon Review Analysis](https://github.com/pashashams/amazon-review-analysis)
+**Reproducible NLP and machine learning study**
+
+An end-to-end analysis of Amazon Reviews’23 (All_Beauty), covering 10,192 deduplicated reviews and 2,216 products.
+
+- Product-disjoint evaluation, leakage-aware feature engineering and unsupervised analysis
+- Validation-selected text logistic regression: 0.8113 test macro-F1 and 0.9198 ROC-AUC
+- Multimodal ablation, model interpretation and reproducible evaluation
+
+`Python` · `scikit-learn` · `pandas` · `NLP` · `TF-IDF`
 
 ### [Melk Metri](https://github.com/pashashams/metri)
 **Fractional real estate investment platform**
@@ -39,6 +50,7 @@ A data-driven graph interface backed by a Neo4j database, with a bilingual Engli
 | Frontend | TypeScript, JavaScript, Next.js, React, Tailwind CSS |
 | Backend | Python, Frappe, Node.js, Express |
 | Databases | MariaDB, Neo4j, Redis |
+| Data & ML | pandas, NumPy, scikit-learn, TF-IDF, Matplotlib |
 | Infrastructure | Docker, Nginx, Git |
 
 ---
