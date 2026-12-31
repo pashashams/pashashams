@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="232" viewBox="0 0 920 232" role="img" aria-labelledby="title description">
+  <title id="title">Pasha Shams | Full-stack developer</title>
+  <desc id="description">A dark navy banner with a subtle system diagram and cyan lettering.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#111e2c"/>
+      <stop offset="1" stop-color="#0a111c"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#51677f" stroke-opacity=".14" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="fade" x1="0" x2="1">
+      <stop stop-color="#0e1723"/>
+      <stop offset=".56" stop-color="#0e1723" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="frame"><rect x="1" y="1" width="918" height="230" rx="14"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="920" height="232" fill="url(#bg)"/>
+    <rect x="480" width="440" height="232" fill="url(#grid)"/>
+    <path d="M626 48H710V100H790V52H858M626 166H710V126H790V180H858" fill="none" stroke="#52778d" stroke-width="1.5" opacity=".8"/>
+    <path d="M710 100V126M790 100V126" fill="none" stroke="#60d9c4" stroke-width="1.5" stroke-dasharray="4 5" opacity=".7"/>
+    <g fill="#132b39" stroke="#60d9c4" stroke-width="1.5">
+      <rect x="609" y="35" width="34" height="26" rx="4"/>
+      <rect x="609" y="153" width="34" height="26" rx="4"/>
+      <rect x="696" y="100" width="28" height="26" rx="4"/>
+      <rect x="776" y="100" width="28" height="26" rx="4"/>
+      <rect x="845" y="39" width="26" height="26" rx="4"/>
+      <rect x="845" y="167" width="26" height="26" rx="4"/>
+    </g>
+    <g fill="#8ce5d2"><circle cx="626" cy="48" r="3"/><circle cx="626" cy="166" r="3"/><circle cx="710" cy="113" r="3"/><circle cx="790" cy="113" r="3"/><circle cx="858" cy="52" r="3"/><circle cx="858" cy="180" r="3"/></g>
+    <rect width="650" height="232" fill="url(#fade)"/>
+    <rect x="49" y="45" width="34" height="4" rx="2" fill="#6de5cc"/>
+    <text x="49" y="75" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="2.1" fill="#8ce5d2">SOFTWARE DEVELOPER</text>
+    <text x="47" y="134" font-family="Inter, Arial, Helvetica, sans-serif" font-size="49" font-weight="700" letter-spacing="-1.8" fill="#f3f6fa">Pasha Shams</text>
+    <text x="49" y="168" font-family="Inter, Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#b3c5d8">Full-stack applications · Data-backed systems</text>
+    <text x="49" y="199" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#8ca2b8">github.com/pashashams</text>
+  </g>
+  <rect x="1" y="1" width="918" height="230" rx="14" fill="none" stroke="#314152" stroke-width="1.5"/>
+</svg>
